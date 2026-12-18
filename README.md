@@ -49,7 +49,7 @@ No install and no build. three.js loads from a CDN through an import map.
 
 ## About me
 
-Computer Science student (Software Engineering) at **Texas A&M University at Galveston**. SQL database TA, pre-calc tutor, and builder of things like [KMNO4 AI Assistant](https://github.com/AiWithAmman) (1,390+ installs, 5.0 rating).
+Computer Science student (Software Engineering) at **Texas A&M University at Galveston**. SQL database TA, pre-calc tutor, calculus (MATH 151) course support tutor from Jan 2027, and builder of things like [KMNO4 AI Assistant](https://github.com/AiWithAmman) (1,390+ installs, 5.0 rating).
 
 <div align="center">
 
